@@ -1,5 +1,7 @@
 # Animedoro Timer ⏱
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ankushKun) [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/ankushkun) [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ankushkun)
+
 <a href="https://ankush.one/animedoro-timer/">
         <img src="./assets/img/icon.png" width="30%" align="right">
 </a>
