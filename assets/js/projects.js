@@ -1,4 +1,4 @@
-/* "From ankush.one": the small card in the corner of focus mode shows one
+/* "From ankushkun.com": the small card in the corner of focus mode shows one
    featured project or recent blog post from the portfolio, rotating every
    twenty seconds. Reads /projects-latest.json from the site (falls back to
    the JSON Feed). If nothing loads the card stays as the plain link. */
@@ -6,7 +6,7 @@
   "use strict";
   var card = document.querySelector("[data-projects]");
   if (!card || !window.fetch) return;
-  var SITE = "https://ankush.one/";
+  var SITE = "https://ankushkun.com/";
   var el = { img: card.querySelector("[data-projects-img]"), summary: card.querySelector("[data-projects-summary]"), title: card.querySelector("[data-projects-title]") };
   var fallbackImg = el.img ? el.img.getAttribute("src") : "";
   var items = [], i = 0, timer = null, EVERY = 20000;
@@ -18,8 +18,8 @@
   function render(it) {
     card.classList.remove("swap"); void card.offsetWidth; card.classList.add("swap");
     card.href = it.url;
-    card.setAttribute("aria-label", it.title + ", a " + it.kind + " on ankush.one");
-    if (el.summary) el.summary.textContent = it.summary || (it.kind === "blog" ? "A post on ankush.one" : "A project on ankush.one");
+    card.setAttribute("aria-label", it.title + ", a " + it.kind + " on ankushkun.com");
+    if (el.summary) el.summary.textContent = it.summary || (it.kind === "blog" ? "A post on ankushkun.com" : "A project on ankushkun.com");
     if (el.title) {
       el.title.innerHTML = ""; var span = document.createElement("span"); span.textContent = it.title; el.title.appendChild(span);
       el.title.classList.remove("marquee");

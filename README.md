@@ -2,7 +2,7 @@
 
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ankushKun) [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/ankushkun) [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ankushkun)
 
-<a href="https://ankush.one/animedoro-timer/">
+<a href="https://ankushkun.com/animedoro-timer/">
         <img src="./assets/img/icon.png" width="30%" align="right">
 </a>
 
@@ -17,7 +17,7 @@ and continue the cycle\
 productivity : 📈\
 You can also set custom time limits if you want.
 
-Use Animedoro [here](https://ankush.one/animedoro-timer/) 👈 😊 (focus mode: [/timer/](https://ankush.one/animedoro-timer/timer/))
+Use Animedoro [here](https://ankushkun.com/animedoro-timer/) 👈 😊 (focus mode: [/timer/](https://ankushkun.com/animedoro-timer/timer/))
 
 ## Screenshots
 
@@ -48,7 +48,7 @@ Smoked frosted glass over 45 animated and still anime scenes, white type, a sky 
   - `timer.js`: the timer, presets, rounds and streak, the block-done overlay, keyboard shortcuts.
   - `wallpaper.js`: the scenes (drifting stills, crossfading) and the picker grid in the sheet.
   - `sheet.js`: the Scenes / Music / Settings / More sheet, full screen, M and F keys.
-  - `projects.js`: the "From ankush.one" card in focus mode, fed by https://ankush.one/projects-latest.json (built by the portfolio site).
+  - `projects.js`: the "From ankushkun.com" card in focus mode, fed by https://ankushkun.com/projects-latest.json (built by the portfolio site).
 - Adding a wallpaper: for a loop, a 960x540 24 fps H.264 `.mp4` plus a 1280x720 `.jpg` poster in `assets/wallpapers/`; for a still, a 1920x1080 jpg plus a 960x540 `-thumb.jpg` under `stills/`, add it to the `data-loops` / `data-stills` lists in both pages and to `manifest.json`.
 - The old URLs (`/Animedoro/` and `/Animedoro/doro/doro.html`) are kept as redirect stubs, so nothing that was ever linked or indexed breaks.
 - `.nojekyll`: GitHub Pages serves the files as they are.
